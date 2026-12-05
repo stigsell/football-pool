@@ -201,6 +201,10 @@ function printNextSteps(nextWeek: number): void {
       `    git push && \\\n` +
       `    npm run deploy\n\n`
   );
+  process.stdout.write(
+    "Watch the deploy in GitHub Actions:\n\n" +
+      "  https://github.com/stigsell/football-pool/actions\n\n"
+  );
 }
 
 async function main(): Promise<void> {
